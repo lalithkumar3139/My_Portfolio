@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lalith Kumar – Aspiring Full Stack Developer</title>
+<meta name="description" content="Portfolio of Lalith Kumar, B.Tech CSE student at JNTUA College of Engineering, Pulivendula (2027), building MERN stack and AI-powered web applications.">
+<meta name="claude:search" content="Dark developer portfolio for Lalith Kumar, a B.Tech computer science student graduating in 2027. Sections: hero, about, skills, projects including an expense tracker, education, currently learning and a contact form. Focus on MERN stack and AI integration.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0e16; --bg2:#0f1522; --card:#121a2a; --line:#212c43; --ink:#e8edf7; --muted:#9aa8c2;
+  --a:#7c9cff; --b:#4fd1c5; --grad:linear-gradient(135deg,#7c9cff,#4fd1c5);
+  --sans:"Plus Jakarta Sans","Segoe UI",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  color-scheme:dark;
+}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.02rem/1.7 var(--sans)}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--b);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 1.25rem}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{position:sticky;top:0;z-index:20;background:rgba(10,14,22,.8);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:.8rem;padding-bottom:.8rem}
+.logo{font:800 1.1rem var(--sans);text-decoration:none;letter-spacing:-.01em}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:.15rem}
+nav a{text-decoration:none;color:var(--muted);padding:.35rem .75rem;border-radius:8px;font-size:.93rem;font-weight:500;transition:color .2s,background .2s}
+nav a:hover{color:var(--ink)}
+nav a.act{color:var(--ink);background:var(--card)}
+.burger{display:none;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:.4rem;cursor:pointer}
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(124,156,255,.22),transparent 60%),radial-gradient(700px 360px at 0% 30%,rgba(79,209,197,.12),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:2.5rem;align-items:center;padding-top:clamp(3rem,8vw,6rem);padding-bottom:clamp(3rem,8vw,6rem)}
+.tag{display:inline-flex;align-items:center;gap:.5rem;font:500 .82rem var(--mono);color:var(--b);border:1px solid var(--line);background:var(--bg2);padding:.3rem .8rem;border-radius:999px;margin-bottom:1.25rem}
+.tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--b)}
+h1{font:800 clamp(2.6rem,7vw,4.4rem)/1.02 var(--sans);letter-spacing:-.035em;margin:0 0 .8rem}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.head{font:600 clamp(1.05rem,2.4vw,1.3rem)/1.4 var(--sans);color:#cbd6ea;margin:0 0 1rem;max-width:34ch}
+.intro{color:var(--muted);max-width:52ch;margin:0 0 1.75rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.2rem;border-radius:10px;font:600 .95rem var(--sans);text-decoration:none;border:1px solid var(--line);color:var(--ink);background:transparent;cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--a)}
+.btn.p{background:var(--grad);color:#07111c;border-color:transparent}
+.soc{display:flex;gap:.6rem}
+.soc a{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:10px;color:var(--muted);transition:color .2s,border-color .2s,transform .2s}
+.soc a:hover{color:var(--ink);border-color:var(--a);transform:translateY(-2px)}
+.code{background:var(--bg2);border:1px solid var(--line);border-radius:16px;font:400 .9rem/1.8 var(--mono);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.code .dots{display:flex;gap:.4rem;padding:.75rem 1rem;border-bottom:1px solid var(--line)}
+.code .dots i{width:10px;height:10px;border-radius:50%;background:#2a3753}
+.code pre{margin:0;padding:1.1rem 1.25rem;overflow-x:auto}
+.k{color:#c792ea}.s{color:#7ee0b5}.n{color:#f2c46d}.c{color:#6b7a99}
+section.blk{padding:clamp(3rem,7vw,5rem) 0;border-top:1px solid var(--line)}
+.eyebrow{font:500 .82rem var(--mono);color:var(--b);margin:0 0 .5rem}
+h2{font:800 clamp(1.8rem,4.5vw,2.5rem)/1.1 var(--sans);letter-spacing:-.025em;margin:0 0 1.75rem}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:2.5rem}
+.about p{color:#c3cee2;margin:0 0 1rem;max-width:60ch}
+.facts{display:grid;gap:.8rem;align-content:start}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem}
+.fact b{display:block;font-size:.8rem;font-family:var(--mono);color:var(--muted);font-weight:400}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.4rem;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:#34466b}
+.ic{width:42px;height:42px;display:grid;place-items:center;border-radius:11px;background:var(--bg2);border:1px solid var(--line);color:var(--a);margin-bottom:.9rem}
+.card h3{font:700 1.1rem var(--sans);margin:0 0 .7rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.chips li{font:400 .85rem var(--mono);color:#c3cee2;background:var(--bg2);border:1px solid var(--line);padding:.15rem .65rem;border-radius:999px}
+.interest{margin-top:1.25rem;color:var(--muted)}
+.interest b{color:var(--ink)}
+.proj{display:flex;flex-direction:column}
+.proj .top{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.6rem}
+.badge{font:500 .75rem var(--mono);color:var(--muted);border:1px dashed var(--line);border-radius:999px;padding:.05rem .6rem}
+.badge.real{color:var(--b);border:1px solid #1d4a47;background:rgba(79,209,197,.08)}
+.proj h3{margin:0}
+.proj p{color:var(--muted);margin:0 0 1rem;font-size:.98rem;flex:1}
+.proj .chips{margin-bottom:1.1rem}
+.links{display:flex;gap:.6rem;flex-wrap:wrap}
+.links a,.links span{display:inline-flex;align-items:center;gap:.4rem;font:600 .88rem var(--sans);text-decoration:none;padding:.4rem .8rem;border-radius:8px;border:1px solid var(--line)}
+.links a:hover{border-color:var(--a)}
+.links span{color:#5d6b88;border-style:dashed;cursor:not-allowed}
+.edu{display:flex;gap:1.25rem;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--a);border-radius:16px;padding:1.6rem}
+.edu h3{font:700 1.25rem var(--sans);margin:0 0 .2rem}
+.edu p{margin:0;color:var(--muted)}
+.yr{font:500 .9rem var(--mono);color:var(--b);margin-top:.6rem!important}
+.learn .card{display:flex;gap:1rem;align-items:flex-start}
+.learn .ic{margin:0}
+.learn h3{margin:0 0 .15rem}
+.learn p{margin:0;color:var(--muted);font-size:.93rem}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
+.clist{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.clist a{display:flex;align-items:center;gap:.8rem;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
+.clist a:hover{border-color:var(--a)}
+.clist small{display:block;color:var(--muted);font-size:.8rem;font-family:var(--mono)}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.5rem}
+label{display:block;font-weight:600;font-size:.92rem;margin-bottom:.3rem}
+input,textarea{width:100%;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font:400 1rem var(--sans);transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--a)}
+textarea{min-height:130px;resize:vertical}
+.f{margin-bottom:1rem}
+.err{color:#ff8a8a;font-size:.85rem;min-height:1.2rem;margin:.25rem 0 0}
+[aria-invalid="true"]{border-color:#ff8a8a}
+.status{margin:1rem 0 0;font-size:.93rem;min-height:1.4rem}
+.status.ok{color:var(--b)}.status.no{color:#ff8a8a}
+footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);font-size:.92rem;text-align:center}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media (max-width:860px){
+  .hero .wrap,.about,.contact{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .burger{display:block}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:.75rem 1.25rem}
+  nav.open{display:flex}
+  .grid3{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.card,.btn,.soc a{transition:none}}
+</style>
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect width="20" height="8" x="2" y="2" rx="2"/><rect width="20" height="8" x="2" y="14" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 17v4M17 19h4"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Lalith<span>.dev</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><svg class="i"><use href="#i-menu"/></svg></button>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#learning">Learning</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero"><div class="wrap">
+    <div>
+      <span class="tag">B.Tech CSE · Class of 2027</span>
+      <h1>Hi, I’m <span>Lalith Kumar</span></h1>
+      <p class="head">Aspiring Full Stack Developer | Building AI-Powered Web Applications</p>
+      <p class="intro">I’m a Computer Science student learning to build complete web applications, from the interface to the database. Right now I’m focused on the MERN stack and on adding AI features to the apps I build.</p>
+      <div class="btns">
+        <a class="btn p" href="#projects">View Projects</a>
+        <a class="btn" href="#contact">Contact Me</a>
+        <a class="btn" id="resume" href="resume.pdf" download><svg class="i"><use href="#i-down"/></svg>Download Resume</a>
+      </div>
+      <div class="soc">
+        <a id="gh" href="https://github.com/Lalith-lali" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg></a>
+        <a id="li" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+      </div>
+    </div>
+    <div class="code" aria-hidden="true">
+      <div class="dots"><i></i><i></i><i></i></div>
+<pre><span class="k">const</span> lalith = {
+  role: <span class="s">"Aspiring Full Stack Developer"</span>,
+  studying: <span class="s">"B.Tech CSE"</span>,
+  graduating: <span class="n">2027</span>,
+  focus: [<span class="s">"MERN Stack"</span>, <span class="s">"AI Integration"</span>],
+  learning: <span class="s">"every day"</span>
+};</pre>
+    </div>
+  </div></div>
+
+  <section id="about" class="blk rv"><div class="wrap about">
+    <div>
+      <p class="eyebrow">// about</p><h2>About me</h2>
+      <p>I’m a Computer Science and Engineering student at JNTUA College of Engineering, Pulivendula, graduating in 2027. I enjoy turning ideas into working software and I’m preparing for a software developer role.</p>
+      <p>I’m drawn to full-stack engineering because it lets me own a feature from the first screen to the last database query. I’m also interested in generative AI and in connecting large language models to real web applications.</p>
+      <p>I learn by building. I like picking up a real problem, breaking it down and working through it step by step, and I’m always looking for the next thing to learn.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>EDUCATION</b>B.Tech CSE, 2023 – 2027</div>
+      <div class="fact"><b>CURRENT FOCUS</b>MERN stack and AI integration</div>
+      <div class="fact"><b>GOAL</b>Software / Full Stack Developer</div>
+    </div>
+  </div></section>
+
+  <section id="skills" class="blk rv"><div class="wrap">
+    <p class="eyebrow">// skills</p><h2>Technical skills</h2>
+    <div class="grid3">
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-monitor"/></svg></div><h3>Frontend</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li></ul></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-server"/></svg></div><h3>Backend</h3><ul class="chips"><li>Node.js</li><li>Express.js</li></ul></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-code"/></svg></div><h3>Programming</h3><ul class="chips"><li>Java</li><li>Python</li></ul></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-db"/></svg></div><h3>Databases</h3><ul class="chips"><li>MongoDB</li><li>MySQL</li></ul></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-cpu"/></svg></div><h3>Core CS</h3><ul class="chips"><li>Data Structures and Algorithms</li><li>OOP</li><li>DBMS</li></ul></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-tool"/></svg></div><h3>Tools</h3><ul class="chips"><li>Git</li><li>GitHub</li><li>VS Code</li></ul></div>
+    </div>
+    <p class="interest"><b>Interests:</b> Generative AI, LLM integration and AI-powered applications.</p>
+  </div></section>
+
+  <section id="projects" class="blk rv"><div class="wrap">
+    <p class="eyebrow">// projects</p><h2>Projects</h2>
+    <div class="grid3" id="plist"></div>
+  </div></section>
+
+  <section id="education" class="blk rv"><div class="wrap">
+    <p class="eyebrow">// education</p><h2>Education</h2>
+    <div class="edu">
+      <div class="ic" style="margin:0"><svg class="i"><use href="#i-cap"/></svg></div>
+      <div><h3>B.Tech in Computer Science and Engineering</h3><p>JNTUA College of Engineering, Pulivendula</p><p class="yr">2023 – 2027</p></div>
+    </div>
+  </div></section>
+
+  <section id="learning" class="blk rv"><div class="wrap">
+    <p class="eyebrow">// learning</p><h2>Currently learning</h2>
+    <div class="grid3 learn" style="grid-template-columns:repeat(2,1fr)">
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-book"/></svg></div><div><h3>MERN Stack Development</h3><p>MongoDB, Express, React and Node.js, building full applications.</p></div></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-spark"/></svg></div><div><h3>AI Integration with Web Apps</h3><p>Adding LLM-powered features to web applications.</p></div></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-cpu"/></svg></div><div><h3>DSA using Java</h3><p>Data structures and algorithms for problem solving.</p></div></div>
+      <div class="card"><div class="ic"><svg class="i"><use href="#i-server"/></svg></div><div><h3>Backend and REST APIs</h3><p>Designing and building clean, reliable APIs.</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="contact" class="blk rv"><div class="wrap contact">
+    <div>
+      <p class="eyebrow">// contact</p><h2>Let’s talk</h2>
+      <p style="color:var(--muted);margin:0 0 1.25rem">I’m open to internships and junior developer opportunities. Send me a message or reach out on any of these.</p>
+      <ul class="clist">
+        <li><a id="c-mail" href="mailto:your.email@example.com"><svg class="i"><use href="#i-mail"/></svg><span><small>EMAIL</small><span id="t-mail">your.email@example.com</span></span></a></li>
+        <li><a id="c-li" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener"><svg class="i"><use href="#i-linkedin"/></svg><span><small>LINKEDIN</small>linkedin.com/in/your-profile</span></a></li>
+        <li><a id="c-gh" href="https://github.com/Lalith-lali" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg><span><small>GITHUB</small>github.com/Lalith-lali</span></a></li>
+      </ul>
+    </div>
+    <form id="form" novalidate>
+      <div class="f"><label for="nm">Name</label><input id="nm" name="name" autocomplete="name" aria-describedby="e-nm"><p class="err" id="e-nm"></p></div>
+      <div class="f"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" aria-describedby="e-em"><p class="err" id="e-em"></p></div>
+      <div class="f"><label for="ms">Message</label><textarea id="ms" name="message" aria-describedby="e-ms"></textarea><p class="err" id="e-ms"></p></div>
+      <button class="btn p" type="submit">Send message</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Lalith Kumar · Built with HTML, CSS and JavaScript</div></footer>
+
+<script>
+/* Edit this block with your real details and projects. */
+var CONFIG={
+  email:"your.email@example.com",
+  github:"https://github.com/Lalith-lali",
+  linkedin:"https://www.linkedin.com/in/your-profile",
+  resume:"resume.pdf"   /* put your resume PDF next to this file with this name */
+};
+var PROJECTS=[
+  {name:"Expense Tracker",real:true,
+   desc:"A Flask-based full stack web app for recording, updating, deleting and reviewing daily expenses.",
+   tech:["Python","Flask","JavaScript"],
+   repo:"https://github.com/Lalith-lali/expense-tracker",demo:""},
+  {name:"MERN Stack Project",real:false,
+   desc:"Placeholder. Replace this with a short description of what your project does and the problem it solves.",
+   tech:["MongoDB","Express","React","Node.js"],repo:"",demo:""},
+  {name:"AI-Powered Web App",real:false,
+   desc:"Placeholder. Replace this with a description of your AI integration project once it is ready.",
+   tech:["Add tech here"],repo:"",demo:""}
+];
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  $("gh").href=CONFIG.github;$("c-gh").href=CONFIG.github;$("li").href=CONFIG.linkedin;$("c-li").href=CONFIG.linkedin;
+  $("c-mail").href="mailto:"+CONFIG.email;$("t-mail").textContent=CONFIG.email;$("resume").href=CONFIG.resume;
+  $("yr").textContent=new Date().getFullYear();
+
+  function link(url,label,icon){
+    return url?'<a href="'+url+'" target="_blank" rel="noopener"><svg class="i" style="width:16px;height:16px"><use href="#'+icon+'"/></svg>'+label+'</a>'
+              :'<span title="Add this link in the PROJECTS list"><svg class="i" style="width:16px;height:16px"><use href="#'+icon+'"/></svg>'+label+'</span>';
+  }
+  $("plist").innerHTML=PROJECTS.map(function(p){
+    return '<article class="card proj"><div class="top"><div class="ic" style="margin:0"><svg class="i"><use href="#i-code"/></svg></div><span class="badge'+(p.real?' real':'')+'">'+(p.real?'Built':'Placeholder')+'</span></div>'+
+      '<h3>'+p.name+'</h3><p>'+p.desc+'</p><ul class="chips">'+p.tech.map(function(t){return'<li>'+t+'</li>'}).join("")+'</ul>'+
+      '<div class="links">'+link(p.repo,"GitHub","i-github")+link(p.demo,"Live demo","i-ext")+'</div></article>';
+  }).join("");
+
+  var burger=$("burger"),nav=$("nav");
+  burger.addEventListener("click",function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+  nav.addEventListener("click",function(e){if(e.target.tagName==="A"){nav.classList.remove("open");burger.setAttribute("aria-expanded","false")}});
+
+  var links=[].slice.call(nav.querySelectorAll("a")),secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+  if("IntersectionObserver" in window){
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove("act")});links[secs.indexOf(e.target)].classList.add("act")}})},{rootMargin:"-40% 0px -55% 0px"});
+    secs.forEach(function(s){spy.observe(s)});
+    var rv=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");rv.unobserve(e.target)}})},{threshold:.1});
+    document.querySelectorAll(".rv").forEach(function(s){rv.observe(s)});
+  }else{document.querySelectorAll(".rv").forEach(function(s){s.classList.add("in")})}
+
+  var form=$("form"),status=$("status");
+  function setErr(id,input,msg){$(id).textContent=msg;if(msg)input.setAttribute("aria-invalid","true");else input.removeAttribute("aria-invalid")}
+  function check(){
+    var n=$("nm"),e=$("em"),m=$("ms"),ok=true;
+    if(n.value.trim().length<2){setErr("e-nm",n,"Please enter your name (at least 2 characters).");ok=false}else setErr("e-nm",n,"");
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e.value.trim())){setErr("e-em",e,"Please enter a valid email address.");ok=false}else setErr("e-em",e,"");
+    if(m.value.trim().length<10){setErr("e-ms",m,"Please write a message of at least 10 characters.");ok=false}else setErr("e-ms",m,"");
+    return ok;
+  }
+  ["nm","em","ms"].forEach(function(id){$(id).addEventListener("blur",check)});
+  form.addEventListener("submit",function(ev){
+    ev.preventDefault();status.className="status";
+    if(!check()){status.className="status no";status.textContent="Please fix the highlighted fields.";return}
+    if(/example\.com$/.test(CONFIG.email)){status.className="status no";status.textContent="Form is valid. Add your real email in CONFIG to receive messages.";return}
+    var body="Name: "+$("nm").value.trim()+"\nEmail: "+$("em").value.trim()+"\n\n"+$("ms").value.trim();
+    location.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Portfolio message from "+$("nm").value.trim())+"&body="+encodeURIComponent(body);
+    status.className="status ok";status.textContent="Opening your email app with the message ready to send.";
+  });
+})();
+</script>
+</body>
+</html>
