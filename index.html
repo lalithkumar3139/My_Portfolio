@@ -90,8 +90,8 @@ h2{font:800 clamp(1.8rem,4.5vw,2.5rem)/1.1 var(--sans);letter-spacing:-.025em;ma
 .learn .ic{margin:0}
 .learn h3{margin:0 0 .15rem}
 .learn p{margin:0;color:var(--muted);font-size:.93rem}
-.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:2.5rem;align-items:start}
-.clist{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+.contact{display:block}
+.clist{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;max-width:560px}
 .clist a{display:flex;align-items:center;gap:.8rem;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;transition:border-color .2s}
 .clist a:hover{border-color:var(--a)}
 .clist small{display:block;color:var(--muted);font-size:.8rem;font-family:var(--mono)}
@@ -126,7 +126,7 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);fon
   <symbol id="i-github" viewBox="0 0 24 24"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></symbol>
   <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l11.7 16H20L8.3 4z"/><path d="M4 20l6.8-6.8M13.2 10.8L20 4"/></symbol>
   <symbol id="i-ext" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
   <symbol id="i-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
@@ -160,11 +160,10 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);fon
       <div class="btns">
         <a class="btn p" href="#projects">View Projects</a>
         <a class="btn" href="#contact">Contact Me</a>
-        <a class="btn" id="resume" href="resume.pdf" download><svg class="i"><use href="#i-down"/></svg>Download Resume</a>
       </div>
       <div class="soc">
-        <a id="gh" href="https://github.com/Lalith-lali" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg></a>
-        <a id="li" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
+        <a id="gh" href="https://github.com/lalithkumar3139" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-github"/></svg></a>
+        <a id="li" href="https://www.linkedin.com/in/lalith-kumar-99ba65449" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-linkedin"/></svg></a>
       </div>
     </div>
     <div class="code" aria-hidden="true">
@@ -208,7 +207,7 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);fon
 
   <section id="projects" class="blk rv"><div class="wrap">
     <p class="eyebrow">// projects</p><h2>Projects</h2>
-    <div class="grid3" id="plist"></div>
+    <div class="card proj" style="max-width:640px"><div class="top"><div class="ic" style="margin:0"><svg class="i"><use href="#i-code"/></svg></div><span class="badge real">In progress</span></div><h3>AI-integrated MERN applications</h3><p>I’m currently working on AI-integrated MERN applications.</p><ul class="chips"><li>MongoDB</li><li>Express.js</li><li>React.js</li><li>Node.js</li><li>AI integration</li></ul></div>
   </div></section>
 
   <section id="education" class="blk rv"><div class="wrap">
@@ -232,20 +231,14 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);fon
   <section id="contact" class="blk rv"><div class="wrap contact">
     <div>
       <p class="eyebrow">// contact</p><h2>Let’s talk</h2>
-      <p style="color:var(--muted);margin:0 0 1.25rem">I’m open to internships and junior developer opportunities. Send me a message or reach out on any of these.</p>
+      <p style="color:var(--muted);margin:0 0 1.25rem">I’m open to internships and junior developer opportunities. You can reach me on any of these.</p>
       <ul class="clist">
-        <li><a id="c-mail" href="lalithkumar.official5408@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span><small>EMAIL</small><span id="t-mail"></span></span></a></li>
-        <li><a id="c-li" href="www.linkedin.com/in/lalith-kumar-99ba65449" target="_blank" rel="noopener"><svg class="i"><use href="#i-linkedin"/></svg><span><small>LINKEDIN</small>linkedin.com/in/lalith-kumar-99ba65449/</span></a></li>
+        <li><a id="c-mail" href="mailto:lalithkumar.official5408@gmail.com"><svg class="i"><use href="#i-mail"/></svg><span><small>EMAIL</small><span id="t-mail">lalithkumar.official5408@gmail.com</span></span></a></li>
+        <li><a id="c-li" href="https://www.linkedin.com/in/lalith-kumar-99ba65449" target="_blank" rel="noopener"><svg class="i"><use href="#i-linkedin"/></svg><span><small>LINKEDIN</small>linkedin.com/in/lalith-kumar-99ba65449</span></a></li>
         <li><a id="c-gh" href="https://github.com/lalithkumar3139" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg><span><small>GITHUB</small>github.com/lalithkumar3139</span></a></li>
+        <li><a id="c-x" href="https://x.com/lalithkumar3139" target="_blank" rel="noopener"><svg class="i"><use href="#i-x"/></svg><span><small>X (TWITTER)</small>x.com/lalithkumar3139</span></a></li>
       </ul>
     </div>
-    <form id="form" novalidate>
-      <div class="f"><label for="nm">Name</label><input id="nm" name="name" autocomplete="name" aria-describedby="e-nm"><p class="err" id="e-nm"></p></div>
-      <div class="f"><label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" aria-describedby="e-em"><p class="err" id="e-em"></p></div>
-      <div class="f"><label for="ms">Message</label><textarea id="ms" name="message" aria-describedby="e-ms"></textarea><p class="err" id="e-ms"></p></div>
-      <button class="btn p" type="submit">Send message</button>
-      <p class="status" id="status" role="status" aria-live="polite"></p>
-    </form>
   </div></section>
 </main>
 
@@ -254,38 +247,16 @@ footer{border-top:1px solid var(--line);padding:1.75rem 0;color:var(--muted);fon
 <script>
 /* Edit this block with your real details and projects. */
 var CONFIG={
-  email:"your.email@example.com",
-  github:"https://github.com/Lalith-lali",
-  linkedin:"https://www.linkedin.com/in/your-profile",
-  resume:"resume.pdf"   /* put your resume PDF next to this file with this name */
+  email:"lalithkumar.official5408@gmail.com",
+  github:"https://github.com/lalithkumar3139",
+  linkedin:"https://www.linkedin.com/in/lalith-kumar-99ba65449",
+  x:"https://x.com/lalithkumar3139"
 };
-var PROJECTS=[
-  {name:"Expense Tracker",real:true,
-   desc:"A Flask-based full stack web app for recording, updating, deleting and reviewing daily expenses.",
-   tech:["Python","Flask","JavaScript"],
-   repo:"https://github.com/Lalith-lali/expense-tracker",demo:""},
-  {name:"MERN Stack Project",real:false,
-   desc:"Placeholder. Replace this with a short description of what your project does and the problem it solves.",
-   tech:["MongoDB","Express","React","Node.js"],repo:"",demo:""},
-  {name:"AI-Powered Web App",real:false,
-   desc:"Placeholder. Replace this with a description of your AI integration project once it is ready.",
-   tech:["Add tech here"],repo:"",demo:""}
-];
 (function(){
   var $=function(id){return document.getElementById(id)};
   $("gh").href=CONFIG.github;$("c-gh").href=CONFIG.github;$("li").href=CONFIG.linkedin;$("c-li").href=CONFIG.linkedin;
-  $("c-mail").href="mailto:"+CONFIG.email;$("t-mail").textContent=CONFIG.email;$("resume").href=CONFIG.resume;
+  $("c-mail").href="mailto:"+CONFIG.email;$("t-mail").textContent=CONFIG.email;$("c-x").href=CONFIG.x;
   $("yr").textContent=new Date().getFullYear();
-
-  function link(url,label,icon){
-    return url?'<a href="'+url+'" target="_blank" rel="noopener"><svg class="i" style="width:16px;height:16px"><use href="#'+icon+'"/></svg>'+label+'</a>'
-              :'<span title="Add this link in the PROJECTS list"><svg class="i" style="width:16px;height:16px"><use href="#'+icon+'"/></svg>'+label+'</span>';
-  }
-  $("plist").innerHTML=PROJECTS.map(function(p){
-    return '<article class="card proj"><div class="top"><div class="ic" style="margin:0"><svg class="i"><use href="#i-code"/></svg></div><span class="badge'+(p.real?' real':'')+'">'+(p.real?'Built':'Placeholder')+'</span></div>'+
-      '<h3>'+p.name+'</h3><p>'+p.desc+'</p><ul class="chips">'+p.tech.map(function(t){return'<li>'+t+'</li>'}).join("")+'</ul>'+
-      '<div class="links">'+link(p.repo,"GitHub","i-github")+link(p.demo,"Live demo","i-ext")+'</div></article>';
-  }).join("");
 
   var burger=$("burger"),nav=$("nav");
   burger.addEventListener("click",function(){var o=nav.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
@@ -299,24 +270,6 @@ var PROJECTS=[
     document.querySelectorAll(".rv").forEach(function(s){rv.observe(s)});
   }else{document.querySelectorAll(".rv").forEach(function(s){s.classList.add("in")})}
 
-  var form=$("form"),status=$("status");
-  function setErr(id,input,msg){$(id).textContent=msg;if(msg)input.setAttribute("aria-invalid","true");else input.removeAttribute("aria-invalid")}
-  function check(){
-    var n=$("nm"),e=$("em"),m=$("ms"),ok=true;
-    if(n.value.trim().length<2){setErr("e-nm",n,"Please enter your name (at least 2 characters).");ok=false}else setErr("e-nm",n,"");
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e.value.trim())){setErr("e-em",e,"Please enter a valid email address.");ok=false}else setErr("e-em",e,"");
-    if(m.value.trim().length<10){setErr("e-ms",m,"Please write a message of at least 10 characters.");ok=false}else setErr("e-ms",m,"");
-    return ok;
-  }
-  ["nm","em","ms"].forEach(function(id){$(id).addEventListener("blur",check)});
-  form.addEventListener("submit",function(ev){
-    ev.preventDefault();status.className="status";
-    if(!check()){status.className="status no";status.textContent="Please fix the highlighted fields.";return}
-    if(/example\.com$/.test(CONFIG.email)){status.className="status no";status.textContent="Form is valid. Add your real email in CONFIG to receive messages.";return}
-    var body="Name: "+$("nm").value.trim()+"\nEmail: "+$("em").value.trim()+"\n\n"+$("ms").value.trim();
-    location.href="mailto:"+CONFIG.email+"?subject="+encodeURIComponent("Portfolio message from "+$("nm").value.trim())+"&body="+encodeURIComponent(body);
-    status.className="status ok";status.textContent="Opening your email app with the message ready to send.";
-  });
 })();
 </script>
 </body>
